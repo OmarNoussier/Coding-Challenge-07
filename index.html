@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Detail | Premium Auto Detailing in Tampa</title>
+
+  <!-- Google Fonts: Archivo for headings, Manrope for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- HEADER: company name + navigation menu -->
+  <header class="site-header">
+    <div class="logo">APEX<span>DETAIL</span></div>
+    <nav class="nav">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#customize">Customize</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN: hero, description, CTA headline, services -->
+  <main>
+    <!-- Hero section -->
+    <section class="hero" id="home">
+      <p class="eyebrow">Tampa's Premium Detailing Studio</p>
+
+      <!-- This is the CTA <h2> the form will update -->
+      <h2 class="cta" id="cta-headline">Make Your Car Look Brand New</h2>
+
+      <p class="hero-desc">
+        We bring showroom-quality detailing to your driveway. From deep interior
+        cleans to ceramic coatings, we treat every vehicle like it's our own.
+      </p>
+
+      <a class="btn-primary" href="#services">Book a Detail</a>
+    </section>
+
+    <!-- Services section: three .service blocks -->
+    <section class="services" id="services">
+      <h3 class="section-title">What We Do</h3>
+
+      <div class="service-grid">
+        <div class="service">
+          <span class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 18v-6a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v6" />
+              <path d="M4 18h16M7 18v2M17 18v2" />
+            </svg>
+          </span>
+          <h4>Interior Detail</h4>
+          <p>Full vacuum, steam clean, leather conditioning, and odor removal for a fresh, like-new cabin.</p>
+        </div>
+
+        <div class="service">
+          <span class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </span>
+          <h4>Paint Correction</h4>
+          <p>Multi-stage polishing to remove swirls and scratches and restore deep, mirror-like gloss.</p>
+        </div>
+
+        <div class="service">
+          <span class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z" />
+              <path d="M9 12l2 2 4-4" />
+            </svg>
+          </span>
+          <h4>Ceramic Coating</h4>
+          <p>Long-lasting protection that repels water, blocks UV damage, and keeps your paint slick for years.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customize section: form to update the CTA headline -->
+    <section class="customize" id="customize">
+      <h3 class="section-title">Personalize Your Headline</h3>
+      <p class="customize-desc">Type a new headline below and update the hero in real time.</p>
+
+      <div class="form-row">
+        <input type="text" id="headline-input" placeholder="Enter a new headline..." />
+        <button id="update-btn" class="btn-primary">Update Headline</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: contact information -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">APEX<span>DETAIL</span></div>
+        <p class="footer-tag">Mobile auto detailing across Tampa Bay.</p>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <p>Phone: (813) 111-0000</p>
+        <p>Email: rocky@usf.edu</p>
+      </div>
+      <div>
+        <h5>Visit / Hours</h5>
+        <p>4202 E. Fowler Avenue, Tampa, FL 33620</p>
+        <p>Mon–Fri: 8 AM – 5 PM</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Apex Detail. All rights reserved.</p>
+  </footer>
+  <script src="cc_7.js"></script>
+</body>
+</html>
